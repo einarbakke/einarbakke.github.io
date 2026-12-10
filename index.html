@@ -3,9 +3,135 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Einar Bakke</title>
+  <title>Einar Bakke · Associate Professor of Finance</title>
+  <meta name="description" content="Einar Bakke, associate professor of finance at Oslo Business School, OsloMet. Research, teaching and contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
-  <h1>Hello World! I'm .einar</h1>
+  <!-- Both languages are in this file. class="en" shows in English, class="nb" in Norwegian; update the two together. -->
+  <a class="skip" href="#main"><span class="en" lang="en">Skip to content</span><span class="nb" lang="nb">Hopp til innhold</span></a>
+
+  <header class="wrap top">
+    <a class="name" href="#main">Einar Bakke</a>
+    <nav>
+      <ul>
+        <li><a href="#research"><span class="en" lang="en">Research</span><span class="nb" lang="nb">Forskning</span></a></li>
+        <li><a href="#teaching"><span class="en" lang="en">Teaching</span><span class="nb" lang="nb">Undervisning</span></a></li>
+        <li><a href="#contact"><span class="en" lang="en">Contact</span><span class="nb" lang="nb">Kontakt</span></a></li>
+      </ul>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Språk">
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-lang="nb" lang="nb" aria-label="Norsk" aria-pressed="false">NO</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap hero">
+      <div>
+        <h1>Einar Bakke</h1>
+        <p class="role"><span class="en" lang="en">Associate Professor of Finance</span><span class="nb" lang="nb">Førsteamanuensis i Finans</span></p>
+        <p class="muted"><span class="en" lang="en">Oslo Business School, OsloMet</span><span class="nb" lang="nb">Handelshøyskolen, OsloMet</span></p>
+        <!-- Placeholder bio: Einar will revise -->
+        <p class="intro en" lang="en">I teach corporate finance and valuation at OsloMet, and entrepreneurial finance at Kristiania University College. My research looks at how companies are priced when they go public, entrepreneurial finance, and personal and household finance.</p>
+        <p class="intro nb" lang="nb">Jeg underviser i finansiering og verdsettelse ved OsloMet, og i entreprenøriell finans ved Høyskolen Kristiania. Forskningen min handler om hvordan selskaper prises når de går på børs, entreprenøriell finans, og privat- og husholdningsøkonomi.</p>
+        <div class="actions">
+          <a class="btn primary" href="#research"><span class="en" lang="en">See my research</span><span class="nb" lang="nb">Se forskningen min</span></a>
+          <a class="btn" href="#contact"><span class="en" lang="en">Contact</span><span class="nb" lang="nb">Kontakt</span></a>
+        </div>
+      </div>
+      <img src="images/einar-bakke.jpg" width="486" height="648" alt="Einar Bakke">
+    </div>
+
+    <section id="research" aria-labelledby="h-research">
+      <div class="wrap">
+        <h2 id="h-research"><span class="en" lang="en">Research</span><span class="nb" lang="nb">Forskning</span></h2>
+        <div class="stack">
+          <p class="en" lang="en">My published research is about how initial public offerings are priced. An initial public offering, or IPO, is when a company sells its shares to the public for the first time.</p>
+          <p class="nb" lang="nb">Den publiserte forskningen min handler om hvordan børsnoteringer prises. En børsnotering (IPO) er når et selskap selger aksjene sine til allmennheten for første gang.</p>
+
+          <article class="card">
+            <p class="label"><span class="en" lang="en">Journal article</span><span class="nb" lang="nb">Vitenskapelig artikkel</span> · 2017</p>
+            <h3 lang="en"><a href="https://doi.org/10.1016/j.jfi.2016.09.003">Partial adjustment to public information in the pricing of IPOs</a></h3>
+            <p class="small muted">Einar Bakke, Tore Leite <span class="en" lang="en">and</span><span class="nb" lang="nb">og</span> Karin S. Thorburn. <em lang="en">Journal of Financial Intermediation</em>, vol. 32.</p>
+          </article>
+
+          <div>
+            <h3><span class="en" lang="en">Conferences and seminars</span><span class="nb" lang="nb">Konferanser og seminarer</span></h3>
+            <p class="small muted"><span lang="en">“Public information and IPO underpricing”</span>, <span class="en" lang="en">with Tore Leite and Karin S. Thorburn.</span><span class="nb" lang="nb">med Tore Leite og Karin S. Thorburn.</span></p>
+            <ul class="rows">
+              <li><span class="muted">2011</span><a lang="en" href="https://hdl.handle.net/11250/3419160">24th Australasian Finance and Banking Conference</a></li>
+              <li><span class="muted">2011</span><a lang="en" href="https://hdl.handle.net/11250/4156385">CFF (Centre for Finance) Seminar</a></li>
+              <li><span class="muted">2011</span><a lang="en" href="https://hdl.handle.net/11250/3348585">Helsinki Finance Seminar</a></li>
+              <li><span class="muted">2011</span><a lang="en" href="https://hdl.handle.net/11250/4837603">21st Annual Utah Winter Finance Conference</a></li>
+            </ul>
+          </div>
+
+          <div class="actions">
+            <a class="btn" href="https://scholar.google.com/citations?user=xWtOc9MAAAAJ&amp;hl=en">Google Scholar</a>
+            <a class="btn" href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=918805">SSRN</a>
+            <a class="btn" href="https://orcid.org/0009-0000-6614-8866">ORCID</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching" aria-labelledby="h-teaching">
+      <div class="wrap">
+        <h2 id="h-teaching"><span class="en" lang="en">Teaching</span><span class="nb" lang="nb">Undervisning</span></h2>
+        <div class="stack">
+          <div>
+            <h3>OsloMet</h3>
+            <ul class="rows courses">
+              <li>
+                <span class="muted">ØABED2000</span>
+                <span><span class="en" lang="en">Corporate finance</span><span class="nb" lang="nb">Investering og finansiering</span><br>
+                <span class="small muted"><span class="en" lang="en">Bachelor · 7.5 credits</span><span class="nb" lang="nb">Bachelor · 7.5 studiepoeng</span></span></span>
+              </li>
+              <li>
+                <span class="muted">ØABED3700<br>ØABED4100</span>
+                <span><span lang="en">Valuation – equity research</span><br>
+                <span class="small muted"><span class="en" lang="en">Bachelor, 7.5 credits · Master, 10 credits</span><span class="nb" lang="nb">Bachelor, 7.5 studiepoeng · Master, 10 studiepoeng</span></span></span>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3>Kristiania</h3>
+            <ul class="rows courses">
+              <li>
+                <span class="muted">ENF4100</span>
+                <span><span class="en" lang="en">Entrepreneurial finance</span><span class="nb" lang="nb">Entreprenøriell finans</span><br>
+                <span class="small muted"><span class="en" lang="en">Master · 7.5 credits</span><span class="nb" lang="nb">Master · 7.5 studiepoeng</span></span></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="h-contact">
+      <div class="wrap">
+        <h2 id="h-contact"><span class="en" lang="en">Contact</span><span class="nb" lang="nb">Kontakt</span></h2>
+        <dl class="facts">
+          <dt><span class="en" lang="en">Email</span><span class="nb" lang="nb">E-post</span></dt>
+          <dd><a href="mailto:einbak@oslomet.no">einbak@oslomet.no</a></dd>
+          <dt><span class="en" lang="en">Phone</span><span class="nb" lang="nb">Telefon</span></dt>
+          <dd><a href="tel:+4793423808">+47 934 23 808</a> <span class="muted">·</span> <a href="https://wa.me/4793423808">WhatsApp</a></dd>
+          <dt><span class="en" lang="en">Office</span><span class="nb" lang="nb">Kontor</span></dt>
+          <dd><span class="en" lang="en">Oslo Business School, OsloMet</span><span class="nb" lang="nb">Handelshøyskolen, OsloMet</span><br>Pilestredet 35, 0166 Oslo</dd>
+          <dt><span class="en" lang="en">University page</span><span class="nb" lang="nb">Ansattside</span></dt>
+          <dd><a class="en" lang="en" href="https://www.oslomet.no/en/about/employee/einbak/">Einar Bakke at OsloMet</a><a class="nb" lang="nb" href="https://www.oslomet.no/om/ansatt/einbak/">Einar Bakke ved OsloMet</a></dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap small muted">© 2026 Einar Bakke</div>
+  </footer>
 </body>
 </html>
