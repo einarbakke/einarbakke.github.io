@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
   <link rel="stylesheet" href="style.css">
   <script src="lang.js"></script>
+  <script src="photo.js" defer></script>
 </head>
 <body>
   <!-- Both languages are in this file. class="en" shows in English, class="nb" in Norwegian; update the two together. -->
@@ -44,7 +45,10 @@
           <a class="btn" href="#contact"><span class="en" lang="en">Contact</span><span class="nb" lang="nb">Kontakt</span></a>
         </div>
       </div>
-      <img src="images/einar-bakke.jpg" width="486" height="648" alt="Einar Bakke">
+      <a class="photo" href="images/einar-bakke-full.jpg">
+        <img src="images/einar-bakke.jpg" srcset="images/einar-bakke.jpg 486w, images/einar-bakke-full.jpg 916w" sizes="(max-width: 800px) 240px, 320px" width="486" height="648" alt="Einar Bakke">
+        <span class="sr"><span class="en" lang="en">Show larger photo</span><span class="nb" lang="nb">Vis større bilde</span></span>
+      </a>
     </div>
 
     <section id="research" aria-labelledby="h-research">

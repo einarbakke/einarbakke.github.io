@@ -51,6 +51,20 @@ a { color: var(--fjord-ink); text-underline-offset: 4px; text-decoration-thickne
 .hero .role { font-size: 24px; line-height: 32px; font-weight: 600; }
 .hero .intro { max-width: 52ch; margin: 24px 0; }
 .hero img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 8px; }
+.photo { display: block; border-radius: 8px; cursor: zoom-in; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Photo pop-up */
+.lightbox { padding: 0; border: 0; background: none; width: 100%; height: 100%; max-width: none; max-height: none; }
+.lightbox[open] { display: flex; align-items: center; justify-content: center; }
+.lightbox::backdrop { background: rgba(0, 0, 0, .88); }
+.lightbox img { display: block; width: auto; height: auto; max-width: min(92vw, 916px); max-height: 88vh; border-radius: 8px; cursor: zoom-out; }
+.lightbox button {
+  position: fixed; top: 16px; right: 16px; width: 44px; height: 44px; display: grid; place-items: center;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 8px; cursor: pointer;
+}
+.lightbox button:hover { background: var(--line); }
+html:has(.lightbox[open]) { overflow: hidden; }
 .actions { display: flex; flex-wrap: wrap; gap: 16px; }
 .btn {
   display: inline-flex; align-items: center; min-height: 44px; padding: 10px 20px;
@@ -89,7 +103,7 @@ footer .wrap { padding-top: 24px; padding-bottom: 40px; }
 @media (max-width: 800px) {
   .wrap { padding-left: 16px; padding-right: 16px; }
   .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 24px; padding-bottom: 64px; }
-  .hero img { max-width: 240px; order: -1; }
+  .hero .photo { max-width: 240px; order: -1; }
   .hero h1 { font-size: 40px; line-height: 44px; }
   .hero .role { font-size: 22px; line-height: 30px; }
   section > .wrap { grid-template-columns: 1fr; gap: 24px; padding-top: 40px; padding-bottom: 40px; }
